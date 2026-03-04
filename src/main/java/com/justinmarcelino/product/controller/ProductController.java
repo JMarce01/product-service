@@ -2,7 +2,6 @@ package com.justinmarcelino.product.controller;
 
 import com.justinmarcelino.product.dto.ProductRequest;
 import com.justinmarcelino.product.dto.ProductResponse;
-import com.justinmarcelino.product.model.Product;
 import com.justinmarcelino.product.service.ProductService;
 import lombok.RequiredArgsConstructor;
 import org.springframework.http.HttpStatus;
